@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrador - Proyecto Kittys</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+  <a href="index.html" class="marca-kittys" title="Academia de Voleibol Kittys">
+    <img src="img/kitty-guino.png" alt="Kitty con guino apoyada en Kittys" class="kitty-guino-img">
+    <span class="marca-sub">ACADEMIA DE VOLEIBOL</span>
+  </a>
+  <ul class="menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="programa.html">Programa</a></li>
+    <li><a href="ponencias.html">Ponencias</a></li>
+    <li><a href="memoria.html">Memoria</a></li>
+    <li><a href="registro.html">Registro</a></li>
+    <li><a href="equipo.html">Equipo Oficial</a></li>
+    <li><a href="pagos.html">Pagos</a></li>
+    <li><a href="admin.html" class="activo">Administrador</a></li>
+  </ul>
+</header>
+<div class="barra-estado">
+  <div>
+    Visitante / Sesion local: <strong id="estado-usuario">Invitado Kittys</strong>
+    (Rol: <strong id="estado-rol">participante</strong>)
+  </div>
+  <div>
+    Cliente JS: <strong>DOM + localStorage + XML</strong>
+  </div>
+</div>
+
+  <main class="contenedor">
+    <section class="titulo-seccion">
+      <h1>Panel de Administrador</h1>
+      <p>Consulta general y tabla de productos / cuotas con sus datos.</p>
+    </section>
+
+    <section class="grid-3">
+      <div class="tarjeta">
+        <span class="etiqueta">Consulta General</span>
+        <h3>Registros Capturados</h3>
+        <p id="total-registros" style="font-size:24px; font-weight:bold; color:#ff1e8a;">0</p>
+        <p>Participantes y ponentes registrados.</p>
+      </div>
+      <div class="tarjeta">
+        <span class="etiqueta">Consulta General</span>
+        <h3>Unidades Vendidas</h3>
+        <p id="total-ventas" style="font-size:24px; font-weight:bold; color:#ff1e8a;">0</p>
+        <p>Acumulado de cuotas y productos.</p>
+      </div>
+      <div class="tarjeta">
+        <span class="etiqueta">Consulta General</span>
+        <h3>Ingresos Acumulados</h3>
+        <p id="total-ingresos" style="font-size:24px; font-weight:bold; color:#111111;">$0.00 MXN</p>
+        <p>Calculado segun ventas y precios.</p>
+      </div>
+    </section>
+
+    <section class="titulo-seccion">
+      <h2>Tabla de Productos y Cuotas</h2>
+      <p>Detalle de precios, cupo disponible y contador de ventas.</p>
+    </section>
+
+    <table class="tabla">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nombre</th>
+          <th>Tipo / Perfil</th>
+          <th>Precio</th>
+          <th>Cupo Disponible</th>
+          <th>Ventas Realizadas</th>
+          <th>Descripcion</th>
+        </tr>
+      </thead>
+      <tbody id="tbody-productos-admin"></tbody>
+    </table>
+
+    <form id="form-agregar-producto" class="tarjeta" style="margin-bottom:24px;">
+      <h3>Agregar Producto o Cuota</h3>
+      <div class="grid-2">
+        <div class="campo">
+          <label for="nombre_producto">Nombre</label>
+          <input type="text" id="nombre_producto" required placeholder="Ej. Pase Visitante">
+        </div>
+        <div class="campo">
+          <label for="tipo_perfil">Tipo / Perfil</label>
+          <select id="tipo_perfil">
+            <option value="participante">participante</option>
+            <option value="ponente">ponente</option>
+            <option value="producto">producto</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="precio_producto">Precio (MXN)</label>
+          <input type="number" step="0.01" id="precio_producto" required placeholder="350.00">
+        </div>
+        <div class="campo">
+          <label for="cupo_producto">Cupo inicial</label>
+          <input type="number" id="cupo_producto" value="20" min="0">
+        </div>
+      </div>
+      <div class="campo">
+        <label for="desc_producto">Descripcion</label>
+        <input type="text" id="desc_producto" placeholder="Descripcion corta del producto o cuota">
+      </div>
+      <button type="submit" class="boton">Guardar en Tabla</button>
+    </form>
+
+    <section class="titulo-seccion">
+      <h2>Consulta General de Registros</h2>
+      <p>Listado de personas registradas en el sistema.</p>
+    </section>
+
+    <table class="tabla">
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Correo</th>
+          <th>Rol</th>
+          <th>Detalle</th>
+          <th>Fecha</th>
+        </tr>
+      </thead>
+      <tbody id="tbody-registros-admin"></tbody>
+    </table>
+  </main>
+
+  <footer class="pie">
+  <p>Proyecto Kittys (Programacion del lado del cliente) - HTML5, CSS3 y JavaScript | <a href="xml/kittys.xml">Ver estructura XML</a> | <a href="admin.html">Panel Administrador</a></p>
+</footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
