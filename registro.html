@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto Kittys - Registro</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Academia <span>Kittys</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="programa.html">Programa</a></li>
+        <li><a href="ponencias.html">Ponencias</a></li>
+        <li><a href="memoria.html">Memoria</a></li>
+        <li><a href="registro.html" class="activo">Registro</a></li>
+        <li><a href="pagos.html">Pagos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Formulario de Registro</h1>
+    <p class="subtitulo">Completa tus datos según tu perfil: Ponente o Participante.</p>
+
+    <form class="formulario" action="pagos.html" method="get">
+      <div class="grupo-campo">
+        <label for="tipo_registro">Tipo de registro</label>
+        <select id="tipo_registro" name="tipo_registro">
+          <option value="participante">Participante (Jugador / Alumno)</option>
+          <option value="ponente">Ponente (Coach / Instructor)</option>
+        </select>
+      </div>
+
+      <div class="grupo-campo">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre completo">
+      </div>
+
+      <div class="grupo-campo">
+        <label for="correo">Correo electrónico</label>
+        <input type="text" id="correo" name="correo" placeholder="correo@ejemplo.com">
+      </div>
+
+      <fieldset>
+        <legend>Datos si eres Ponente</legend>
+
+        <div class="grupo-campo">
+          <label for="titulo_ponencia">Título de ponencia</label>
+          <input type="text" id="titulo_ponencia" name="titulo_ponencia" placeholder="Ej. Sistemas defensivos en voleibol">
+        </div>
+
+        <div class="grupo-campo">
+          <label for="area_tematica">Área temática</label>
+          <input type="text" id="area_tematica" name="area_tematica" placeholder="Ej. Recepción y Defensa">
+        </div>
+
+        <div class="grupo-campo">
+          <label for="resumen">Resumen</label>
+          <textarea id="resumen" name="resumen" rows="3" placeholder="Breve descripción de la ponencia"></textarea>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Datos si eres Participante</legend>
+
+        <div class="grupo-campo">
+          <label for="institucion">Institución</label>
+          <input type="text" id="institucion" name="institucion" placeholder="Ej. Instituto Tecnológico de La Laguna">
+        </div>
+
+        <div class="grupo-campo">
+          <label for="tipo_asistencia">Tipo de asistencia</label>
+          <select id="tipo_asistencia" name="tipo_asistencia">
+            <option value="presencial">Presencial</option>
+            <option value="virtual">Virtual</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <button type="submit" class="boton">Continuar a Pagos</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Proyecto Kittys (HTML, XML y CSS) - <a href="xml/kittys.xml" target="_blank">Ver archivo XML</a></p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto Kittys - Memoria</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Academia <span>Kittys</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="programa.html">Programa</a></li>
+        <li><a href="ponencias.html">Ponencias</a></li>
+        <li><a href="memoria.html" class="activo">Memoria</a></li>
+        <li><a href="registro.html">Registro</a></li>
+        <li><a href="pagos.html">Pagos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Memoria y Repositorio de PDFs</h1>
+    <p class="subtitulo">Consulta los documentos oficiales por edición y categoría.</p>
+
+    <form class="filtros" action="#" method="get">
+      <div class="campo-filtro">
+        <label for="edicion">Edición / Año</label>
+        <select id="edicion" name="edicion">
+          <option value="todas">Todas las ediciones</option>
+          <option value="2026">2026</option>
+          <option value="2025">2025</option>
+          <option value="2024">2024</option>
+        </select>
+      </div>
+
+      <div class="campo-filtro">
+        <label for="categoria">Categoría</label>
+        <select id="categoria" name="categoria">
+          <option value="todas">Todas las categorías</option>
+          <option value="reglamento">Reglamento</option>
+          <option value="manual">Manual Técnico</option>
+          <option value="memoria">Memoria de Torneo</option>
+        </select>
+      </div>
+
+      <button type="submit" class="boton">Filtrar</button>
+    </form>
+
+    <div class="grid-3">
+      <div class="tarjeta">
+        <h3>Reglamento Oficial Torneo Kittys 2026</h3>
+        <ul>
+          <li><strong>Archivo:</strong> reglamento-kittys-2026.pdf</li>
+          <li><strong>Autor:</strong> Comité Técnico Kittys</li>
+          <li><strong>Año:</strong> 2026</li>
+          <li><strong>Categoría:</strong> Reglamento</li>
+        </ul>
+        <a href="docs/reglamento-kittys-2026.pdf" target="_blank" class="boton">Ver PDF</a>
+      </div>
+
+      <div class="tarjeta">
+        <h3>Manual Técnico de Recepción y Defensa</h3>
+        <ul>
+          <li><strong>Archivo:</strong> manual-tecnico-voleibol-2025.pdf</li>
+          <li><strong>Autor:</strong> Coach Laura Méndez</li>
+          <li><strong>Año:</strong> 2025</li>
+          <li><strong>Categoría:</strong> Manual Técnico</li>
+        </ul>
+        <a href="docs/manual-tecnico-voleibol-2025.pdf" target="_blank" class="boton">Ver PDF</a>
+      </div>
+
+      <div class="tarjeta">
+        <h3>Memoria Estadística Copa Kittys 2024</h3>
+        <ul>
+          <li><strong>Archivo:</strong> memoria-copa-kittys-2024.pdf</li>
+          <li><strong>Autor:</strong> Coordinación Kittys</li>
+          <li><strong>Año:</strong> 2024</li>
+          <li><strong>Categoría:</strong> Memoria de Torneo</li>
+        </ul>
+        <a href="docs/memoria-copa-kittys-2024.pdf" target="_blank" class="boton">Ver PDF</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Proyecto Kittys (HTML, XML y CSS) - <a href="xml/kittys.xml" target="_blank">Ver archivo XML</a></p>
+  </footer>
+
+</body>
+</html>

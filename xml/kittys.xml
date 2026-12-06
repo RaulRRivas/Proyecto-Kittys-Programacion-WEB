@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE academia_kittys [
+  <!ELEMENT academia_kittys (evento, programa, ponencias, memoria, tarifas)>
+  <!ELEMENT evento (nombre, sede, ciudad, fechas, modalidad)>
+  <!ELEMENT nombre (#PCDATA)>
+  <!ELEMENT sede (#PCDATA)>
+  <!ELEMENT ciudad (#PCDATA)>
+  <!ELEMENT fechas (#PCDATA)>
+  <!ELEMENT modalidad (#PCDATA)>
+
+  <!ELEMENT programa (actividad+)>
+  <!ELEMENT actividad (titulo, dia, hora, tipo, sala, ponente)>
+  <!ELEMENT titulo (#PCDATA)>
+  <!ELEMENT dia (#PCDATA)>
+  <!ELEMENT hora (#PCDATA)>
+  <!ELEMENT tipo (#PCDATA)>
+  <!ELEMENT sala (#PCDATA)>
+  <!ELEMENT ponente (#PCDATA)>
+
+  <!ELEMENT ponencias (ponencia+)>
+  <!ELEMENT ponencia (titulo, area_tematica, ponente, horario, resumen)>
+  <!ELEMENT area_tematica (#PCDATA)>
+  <!ELEMENT horario (#PCDATA)>
+  <!ELEMENT resumen (#PCDATA)>
+
+  <!ELEMENT memoria (documento+)>
+  <!ELEMENT documento (nombre_archivo, titulo, autor, anio, categoria)>
+  <!ELEMENT nombre_archivo (#PCDATA)>
+  <!ELEMENT autor (#PCDATA)>
+  <!ELEMENT anio (#PCDATA)>
+  <!ELEMENT categoria (#PCDATA)>
+
+  <!ELEMENT tarifas (tarifa+)>
+  <!ELEMENT tarifa (perfil, precio, moneda, descripcion)>
+  <!ELEMENT perfil (#PCDATA)>
+  <!ELEMENT precio (#PCDATA)>
+  <!ELEMENT moneda (#PCDATA)>
+  <!ELEMENT descripcion (#PCDATA)>
+]>
+<academia_kittys>
+  <evento>
+    <nombre>Congreso y Clinica Academia de Voleibol Kittys 2026</nombre>
+    <sede>Gimnasio Kittys Arena</sede>
+    <ciudad>Torreon, Coahuila</ciudad>
+    <fechas>15 al 18 de Octubre de 2026</fechas>
+    <modalidad>Presencial y Virtual</modalidad>
+  </evento>
+
+  <programa>
+    <actividad>
+      <titulo>Fundamentos de Recepcion y Defensa Baja</titulo>
+      <dia>Jueves 15 Oct</dia>
+      <hora>09:00 - 11:00</hora>
+      <tipo>Ponencia</tipo>
+      <sala>Cancha Central</sala>
+      <ponente>Coach Laura Mendez</ponente>
+    </actividad>
+    <actividad>
+      <titulo>Tecnica de Saque Flotante y en Salto</titulo>
+      <dia>Jueves 15 Oct</dia>
+      <hora>16:00 - 18:00</hora>
+      <tipo>Entrenamiento</tipo>
+      <sala>Cancha 2</sala>
+      <ponente>Coach Carlos Rivera</ponente>
+    </actividad>
+    <actividad>
+      <titulo>Sistemas Tacticos 5-1 y Lectura de Bloqueo</titulo>
+      <dia>Viernes 16 Oct</dia>
+      <hora>10:00 - 12:00</hora>
+      <tipo>Ponencia</tipo>
+      <sala>Sala Tactica</sala>
+      <ponente>Coach Roberto Salgado</ponente>
+    </actividad>
+    <actividad>
+      <titulo>Torneo Relampago Copa Kittys</titulo>
+      <dia>Sabado 17 Oct</dia>
+      <hora>11:00 - 14:00</hora>
+      <tipo>Torneo</tipo>
+      <sala>Cancha Central</sala>
+      <ponente>Comite Tecnico Kittys</ponente>
+    </actividad>
+  </programa>
+
+  <ponencias>
+    <ponencia>
+      <titulo>Mecanica de Defensa Baja y Transicion</titulo>
+      <area_tematica>Recepcion y Defensa</area_tematica>
+      <ponente>Coach Laura Mendez</ponente>
+      <horario>Jueves 15 Oct - 09:00 a 11:00 hrs</horario>
+      <resumen>Postura base, control de antebrazos y transicion rapida al contraataque.</resumen>
+    </ponencia>
+    <ponencia>
+      <titulo>Toma de Decisiones del Acomodador en Sistema 5-1</titulo>
+      <area_tematica>Armado y Tactica</area_tematica>
+      <ponente>Coach Roberto Salgado</ponente>
+      <horario>Viernes 16 Oct - 10:00 a 12:00 hrs</horario>
+      <resumen>Lectura del bloqueo central rival y distribucion de juego rapido.</resumen>
+    </ponencia>
+    <ponencia>
+      <titulo>Biomecanica del Remate por Zona 4</titulo>
+      <area_tematica>Ataque y Potencia</area_tematica>
+      <ponente>Coach Andres Dominguez</ponente>
+      <horario>Viernes 16 Oct - 16:30 a 18:30 hrs</horario>
+      <resumen>Pasos de aproximacion, salto vertical y prevencion de lesiones.</resumen>
+    </ponencia>
+  </ponencias>
+
+  <memoria>
+    <documento>
+      <nombre_archivo>reglamento-kittys-2026.pdf</nombre_archivo>
+      <titulo>Reglamento Oficial Torneo Kittys 2026</titulo>
+      <autor>Comite Tecnico Kittys</autor>
+      <anio>2026</anio>
+      <categoria>Reglamento</categoria>
+    </documento>
+    <documento>
+      <nombre_archivo>manual-tecnico-voleibol-2025.pdf</nombre_archivo>
+      <titulo>Manual Tecnico de Recepcion y Defensa</titulo>
+      <autor>Coach Laura Mendez</autor>
+      <anio>2025</anio>
+      <categoria>Manual Tecnico</categoria>
+    </documento>
+    <documento>
+      <nombre_archivo>memoria-copa-kittys-2024.pdf</nombre_archivo>
+      <titulo>Memoria Copa Kittys 2024</titulo>
+      <autor>Coordinacion Kittys</autor>
+      <anio>2024</anio>
+      <categoria>Memoria</categoria>
+    </documento>
+  </memoria>
+
+  <tarifas>
+    <tarifa>
+      <perfil>Participante (Jugador / Alumno)</perfil>
+      <precio>850.00</precio>
+      <moneda>MXN</moneda>
+      <descripcion>Acceso a clinicas en cancha, torneo de fogueo y playera oficial.</descripcion>
+    </tarifa>
+    <tarifa>
+      <perfil>Ponente (Coach / Instructor)</perfil>
+      <precio>450.00</precio>
+      <moneda>MXN</moneda>
+      <descripcion>Espacio para impartir ponencia, sala tactica y constancia.</descripcion>
+    </tarifa>
+  </tarifas>
+</academia_kittys>

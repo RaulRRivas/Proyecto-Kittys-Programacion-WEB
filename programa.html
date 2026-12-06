@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto Kittys - Programa</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Academia <span>Kittys</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="programa.html" class="activo">Programa</a></li>
+        <li><a href="ponencias.html">Ponencias</a></li>
+        <li><a href="memoria.html">Memoria</a></li>
+        <li><a href="registro.html">Registro</a></li>
+        <li><a href="pagos.html">Pagos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Programa de Actividades</h1>
+    <p class="subtitulo">Agenda por día y hora. Filtra por día, tipo de actividad o sala.</p>
+
+    <form class="filtros" action="#" method="get">
+      <div class="campo-filtro">
+        <label for="dia">Día</label>
+        <select id="dia" name="dia">
+          <option value="todos">Todos los días</option>
+          <option value="jueves">Jueves 15 Oct</option>
+          <option value="viernes">Viernes 16 Oct</option>
+          <option value="sabado">Sábado 17 Oct</option>
+        </select>
+      </div>
+
+      <div class="campo-filtro">
+        <label for="tipo">Tipo</label>
+        <select id="tipo" name="tipo">
+          <option value="todos">Todos los tipos</option>
+          <option value="ponencia">Ponencia</option>
+          <option value="entrenamiento">Entrenamiento</option>
+          <option value="torneo">Torneo</option>
+        </select>
+      </div>
+
+      <div class="campo-filtro">
+        <label for="sala">Sala / Cancha</label>
+        <select id="sala" name="sala">
+          <option value="todos">Todas las salas</option>
+          <option value="central">Cancha Central</option>
+          <option value="cancha2">Cancha 2</option>
+          <option value="tactica">Sala Táctica</option>
+        </select>
+      </div>
+
+      <button type="submit" class="boton">Filtrar</button>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Día y Hora</th>
+          <th>Actividad</th>
+          <th>Tipo</th>
+          <th>Sala</th>
+          <th>Ponente</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Jueves 15 Oct - 09:00 a 11:00</td>
+          <td>Fundamentos de Recepción y Defensa Baja</td>
+          <td>Ponencia</td>
+          <td>Cancha Central</td>
+          <td>Coach Laura Méndez</td>
+        </tr>
+        <tr>
+          <td>Jueves 15 Oct - 16:00 a 18:00</td>
+          <td>Técnica de Saque Flotante y en Salto</td>
+          <td>Entrenamiento</td>
+          <td>Cancha 2</td>
+          <td>Coach Carlos Rivera</td>
+        </tr>
+        <tr>
+          <td>Viernes 16 Oct - 10:00 a 12:00</td>
+          <td>Sistemas Tácticos 5-1 y Lectura de Bloqueo</td>
+          <td>Ponencia</td>
+          <td>Sala Táctica</td>
+          <td>Coach Roberto Salgado</td>
+        </tr>
+        <tr>
+          <td>Viernes 16 Oct - 16:30 a 18:30</td>
+          <td>Biomecánica del Remate por Zona 4</td>
+          <td>Ponencia</td>
+          <td>Cancha Central</td>
+          <td>Coach Andrés Domínguez</td>
+        </tr>
+        <tr>
+          <td>Sábado 17 Oct - 11:00 a 14:00</td>
+          <td>Torneo Relámpago Copa Kittys</td>
+          <td>Torneo</td>
+          <td>Cancha Central</td>
+          <td>Comité Técnico Kittys</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Proyecto Kittys (HTML, XML y CSS) - <a href="xml/kittys.xml" target="_blank">Ver archivo XML</a></p>
+  </footer>
+
+</body>
+</html>
