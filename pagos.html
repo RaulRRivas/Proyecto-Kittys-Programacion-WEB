@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagos - Proyecto Kittys</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+  <a href="index.html" class="marca-kittys" title="Academia de Voleibol Kittys">
+    <img src="img/kitty-guino.png" alt="Kitty con guino apoyada en Kittys" class="kitty-guino-img">
+    <span class="marca-sub">ACADEMIA DE VOLEIBOL</span>
+  </a>
+  <ul class="menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="programa.html">Programa</a></li>
+    <li><a href="ponencias.html">Ponencias</a></li>
+    <li><a href="memoria.html">Memoria</a></li>
+    <li><a href="registro.html">Registro</a></li>
+    <li><a href="equipo.html">Equipo Oficial</a></li>
+    <li><a href="pagos.html" class="activo">Pagos</a></li>
+    <li><a href="admin.html">Administrador</a></li>
+  </ul>
+</header>
+<div class="barra-estado">
+  <div>
+    Visitante / Sesion local: <strong id="estado-usuario">Invitado Kittys</strong>
+    (Rol: <strong id="estado-rol">participante</strong>)
+  </div>
+  <div>
+    Cliente JS: <strong>DOM + localStorage + XML</strong>
+  </div>
+</div>
+
+  <main class="contenedor">
+    <section class="titulo-seccion">
+      <h1>Pagos y Cuotas (PayPal)</h1>
+      <p>Al pagar con PayPal se actualiza el cupo y las ventas en el cliente y puedes descargar tu recibo en PDF.</p>
+    </section>
+
+    <div id="caja-recibo" class="caja-aviso oculto"></div>
+
+    <section id="grid-pagos" class="grid-2"></section>
+  </main>
+
+  <footer class="pie">
+  <p>Proyecto Kittys (Programacion del lado del cliente) - HTML5, CSS3 y JavaScript | <a href="xml/kittys.xml">Ver estructura XML</a> | <a href="admin.html">Panel Administrador</a></p>
+</footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
