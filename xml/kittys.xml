@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE proyectoKittys [
+  <!ELEMENT proyectoKittys (evento, cuotas)>
+  <!ELEMENT evento (nombre, sede, fechas)>
+  <!ELEMENT nombre (#PCDATA)>
+  <!ELEMENT sede (#PCDATA)>
+  <!ELEMENT fechas (#PCDATA)>
+  <!ELEMENT cuotas (cuota+)>
+  <!ELEMENT cuota (titulo, rol, precio)>
+  <!ELEMENT titulo (#PCDATA)>
+  <!ELEMENT rol (#PCDATA)>
+  <!ELEMENT precio (#PCDATA)>
+]>
+<proyectoKittys>
+  <evento>
+    <nombre>Academia de Voleibol Kittys</nombre>
+    <sede>Kittys Arena, Torreon, Coahuila</sede>
+    <fechas>15 al 18 de octubre de 2026</fechas>
+  </evento>
+  <cuotas>
+    <cuota>
+      <titulo>Pase Jugador</titulo>
+      <rol>participante</rol>
+      <precio>850.00 MXN</precio>
+    </cuota>
+    <cuota>
+      <titulo>Acreditacion Coach / Ponente</titulo>
+      <rol>ponente</rol>
+      <precio>450.00 MXN</precio>
+    </cuota>
+  </cuotas>
+</proyectoKittys>
