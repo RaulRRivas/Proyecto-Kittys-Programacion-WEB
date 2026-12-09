@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro - Proyecto Kittys</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <a href="index.html" class="marca-kittys" title="Academia de Voleibol Kittys">
+      <img src="img/kitty-guino.png" alt="Kitty con guino apoyada en Kittys" class="kitty-guino-img">
+      <span class="marca-sub">ACADEMIA KITTYS</span>
+    </a>
+    <ul class="menu">
+    <li><a href="index.html">Menu Principal</a></li>
+    <li><a href="programa.html">Programa</a></li>
+    <li><a href="ponencias.html">Ponencias</a></li>
+    <li><a href="memoria.html">Memoria</a></li>
+    <li><a href="registro.html" class="activo">Registro</a></li>
+    <li><a href="equipo.html">Equipo Oficial</a></li>
+    <li><a href="pagos.html">Pagos</a></li>
+    <li><a href="admin.html">Administrador</a></li>
+    </ul>
+  </header>
+  <div class="barra-estado">
+    <div>
+      Sesion activa: <strong id="estado-usuario">Invitado Kittys</strong> (Tipo sesion: <strong id="estado-rol-sesion">usuario</strong>)
+    </div>
+    <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+      <select id="select-rol-sesion-local" aria-label="Cambiar tipo de sesion" style="padding:3px 6px; font-size:12px;">
+        <option value="usuario">Sesion Usuario</option>
+        <option value="admin">Sesion Admin</option>
+      </select>
+      <button type="button" id="btn-cambiar-sesion-local" class="boton-secundario" style="padding:3px 8px; font-size:12px;">Cambiar</button>
+    </div>
+  </div>
+
+  <main class="contenedor">
+    <section class="titulo-seccion">
+      <h1>Registro de Participante o Coach</h1>
+      <p>Captura tus datos con validacion RegEx para continuar a la seccion de pagos.</p>
+    </section>
+
+    <form id="form-registro" class="tarjeta" novalidate>
+      <div class="campo">
+        <label for="rol">Tipo de registro</label>
+        <select id="rol" name="rol">
+          <option value="participante">Participante (Jugador)</option>
+          <option value="ponente">Coach / Instructor</option>
+        </select>
+      </div>
+
+      <div class="grid-2">
+        <div class="campo">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Carlos">
+          <span id="err-nombre" class="error-campo"></span>
+        </div>
+        <div class="campo">
+          <label for="correo">Correo electronico</label>
+          <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com">
+          <span id="err-correo" class="error-campo"></span>
+        </div>
+      </div>
+
+      <div id="seccion-participante" class="tarjeta" style="margin-bottom:14px;">
+        <h3>Datos de Participante</h3>
+        <div class="grid-2">
+          <div class="campo">
+            <label for="institucion">Institucion o Club</label>
+            <input type="text" id="institucion" name="institucion" placeholder="Ej. Academia Kittys">
+          </div>
+          <div class="campo">
+            <label for="asistencia">Tipo de asistencia</label>
+            <select id="asistencia" name="asistencia">
+              <option value="Presencial">Presencial</option>
+              <option value="Virtual">Virtual</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div id="seccion-ponente" class="tarjeta oculto" style="margin-bottom:16px;">
+        <h3>Datos de Coach</h3>
+        <div class="grid-2">
+          <div class="campo">
+            <label for="titulo_ponencia">Titulo de ponencia / clinica</label>
+            <input type="text" id="titulo_ponencia" name="titulo_ponencia" placeholder="Ej. Defensa y cobertura">
+          </div>
+          <div class="campo">
+            <label for="area_tematica">Area especialidad</label>
+            <select id="area_tematica" name="area_tematica">
+              <option value="Defensa">Defensa</option>
+              <option value="Ataque">Ataque</option>
+              <option value="Armado">Armado</option>
+              <option value="Preparacion Fisica">Preparacion Fisica</option>
+            </select>
+          </div>
+        </div>
+        <div class="campo">
+          <label for="resumen">Resumen</label>
+          <textarea id="resumen" name="resumen" rows="3" placeholder="Breve descripcion de sus entrenamientos..."></textarea>
+        </div>
+      </div>
+
+      <button type="submit" class="boton">Registrar y continuar a Pagos</button>
+    </form>
+  </main>
+
+  <footer class="pie">
+    <p>Proyecto Kittys - Academia de Voleibol (YMCA, Torreon, Coahuila | 15 de enero al 18 de agosto del 2027) | <a href="xml/kittys.xml">Ver estructura XML</a> | <a href="admin.html">Panel Administrador</a></p>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

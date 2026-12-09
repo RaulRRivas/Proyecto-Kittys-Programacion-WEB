@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE proyectoKittys [
+  <!ELEMENT proyectoKittys (evento, programa, ponencias, memoria, cuotas)>
+  <!ELEMENT evento (nombre, sede, fechas)>
+  <!ELEMENT nombre (#PCDATA)>
+  <!ELEMENT sede (#PCDATA)>
+  <!ELEMENT fechas (#PCDATA)>
+  <!ELEMENT programa (actividad+)>
+  <!ELEMENT actividad (dia, hora, titulo, tipo, sala, ponente)>
+  <!ELEMENT dia (#PCDATA)>
+  <!ELEMENT hora (#PCDATA)>
+  <!ELEMENT titulo (#PCDATA)>
+  <!ELEMENT tipo (#PCDATA)>
+  <!ELEMENT sala (#PCDATA)>
+  <!ELEMENT ponente (#PCDATA)>
+  <!ELEMENT ponencias (ponencia+)>
+  <!ELEMENT ponencia (titulo, ponente, horario, area, resumen)>
+  <!ATTLIST ponencia id CDATA #REQUIRED>
+  <!ELEMENT horario (#PCDATA)>
+  <!ELEMENT area (#PCDATA)>
+  <!ELEMENT resumen (#PCDATA)>
+  <!ELEMENT memoria (documento+)>
+  <!ELEMENT documento (archivo, titulo, autor, anio, categoria)>
+  <!ELEMENT archivo (#PCDATA)>
+  <!ELEMENT autor (#PCDATA)>
+  <!ELEMENT anio (#PCDATA)>
+  <!ELEMENT categoria (#PCDATA)>
+  <!ELEMENT cuotas (cuota+)>
+  <!ELEMENT cuota (nombre, rol, precio, cupo, ventas, descripcion)>
+  <!ATTLIST cuota id CDATA #REQUIRED>
+  <!ELEMENT rol (#PCDATA)>
+  <!ELEMENT precio (#PCDATA)>
+  <!ELEMENT cupo (#PCDATA)>
+  <!ELEMENT ventas (#PCDATA)>
+  <!ELEMENT descripcion (#PCDATA)>
+]>
+<proyectoKittys>
+  <evento>
+    <nombre>Ciclo y Clinica Academia de Voleibol Kittys 2027</nombre>
+    <sede>YMCA, Torreon, Coahuila</sede>
+    <fechas>15 de enero al 18 de agosto del 2027</fechas>
+  </evento>
+  <programa>
+    <actividad>
+      <dia>Jueves</dia>
+      <hora>09:00 - 11:00</hora>
+      <titulo>Recepcion y defensa baja</titulo>
+      <tipo>Clinica</tipo>
+      <sala>Cancha Central</sala>
+      <ponente>Coach Laura Mendez</ponente>
+    </actividad>
+    <actividad>
+      <dia>Jueves</dia>
+      <hora>16:00 - 18:00</hora>
+      <titulo>Saque y transicion</titulo>
+      <tipo>Entrenamiento</tipo>
+      <sala>Cancha 2</sala>
+      <ponente>Coach Carlos Rivera</ponente>
+    </actividad>
+    <actividad>
+      <dia>Viernes</dia>
+      <hora>10:00 - 12:00</hora>
+      <titulo>Sistemas tacticos y bloqueo</titulo>
+      <tipo>Clinica</tipo>
+      <sala>Sala Tactica</sala>
+      <ponente>Coach Roberto Salgado</ponente>
+    </actividad>
+    <actividad>
+      <dia>Sabado</dia>
+      <hora>11:00 - 13:30</hora>
+      <titulo>Partido de fogueo Kittys</titulo>
+      <tipo>Fogueo</tipo>
+      <sala>Cancha Central</sala>
+      <ponente>Comite Tecnico Kittys</ponente>
+    </actividad>
+  </programa>
+  <ponencias>
+    <ponencia id="1">
+      <titulo>Defensa de campo y cobertura</titulo>
+      <ponente>Coach Laura Mendez</ponente>
+      <horario>Jueves 09:00 hrs</horario>
+      <area>Defensa</area>
+      <resumen>Posicionamiento, lectura de remate y cobertura ofensiva para jugadores y equipos.</resumen>
+    </ponencia>
+    <ponencia id="2">
+      <titulo>Armado y distribucion ofensiva</titulo>
+      <ponente>Coach Roberto Salgado</ponente>
+      <horario>Viernes 10:00 hrs</horario>
+      <area>Armado</area>
+      <resumen>Toma de decisiones del acomodador y coordinacion con atacantes por las bandas y centro.</resumen>
+    </ponencia>
+    <ponencia id="3">
+      <titulo>Remate y bloqueo en red</titulo>
+      <ponente>Coach Andres Dominguez</ponente>
+      <horario>Viernes 16:30 hrs</horario>
+      <area>Ataque y bloqueo</area>
+      <resumen>Carrera de aproximacion, salto, golpeo y desplazamiento lateral en bloqueo.</resumen>
+    </ponencia>
+  </ponencias>
+  <memoria>
+    <documento>
+      <archivo>reglamento-kittys-2026.pdf</archivo>
+      <titulo>Reglamento Oficial Kittys 2026</titulo>
+      <autor>Comite Kittys</autor>
+      <anio>2026</anio>
+      <categoria>Reglamento</categoria>
+    </documento>
+    <documento>
+      <archivo>manual-tecnico-voleibol-2025.pdf</archivo>
+      <titulo>Manual Tecnico de Voleibol</titulo>
+      <autor>Coach Laura Mendez</autor>
+      <anio>2025</anio>
+      <categoria>Manual</categoria>
+    </documento>
+    <documento>
+      <archivo>memoria-copa-kittys-2024.pdf</archivo>
+      <titulo>Memoria Copa Kittys 2024</titulo>
+      <autor>Coordinacion Deportiva</autor>
+      <anio>2024</anio>
+      <categoria>Memoria</categoria>
+    </documento>
+  </memoria>
+  <cuotas>
+    <cuota id="1">
+      <nombre>Pase Jugador - Temporada y Clinicas</nombre>
+      <rol>participante</rol>
+      <precio>850.00</precio>
+      <cupo>40</cupo>
+      <ventas>12</ventas>
+      <descripcion>Clinicas en cancha, partidos de fogueo y credencial oficial.</descripcion>
+    </cuota>
+    <cuota id="2">
+      <nombre>Acreditacion Coach / Ponente</nombre>
+      <rol>ponente</rol>
+      <precio>450.00</precio>
+      <cupo>15</cupo>
+      <ventas>4</ventas>
+      <descripcion>Espacio para clinica tecnica, sala tactica y constancia.</descripcion>
+    </cuota>
+    <cuota id="3">
+      <nombre>Jersey Oficial Kittys Rosa/Negro</nombre>
+      <rol>producto</rol>
+      <precio>650.00</precio>
+      <cupo>25</cupo>
+      <ventas>8</ventas>
+      <descripcion>Jersey oficial de la academia con diseno rosa y negro.</descripcion>
+    </cuota>
+  </cuotas>
+</proyectoKittys>

@@ -1,0 +1,617 @@
+/* Hoja de estilos unificada de Proyecto Kittys (Responsivo y UX) */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f6;
+  color: #111111;
+  line-height: 1.5;
+}
+
+/* Barra superior con logo y menu de navegacion */
+.encabezado {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  border-bottom: 4px solid #ff1e8a;
+}
+
+.marca-kittys {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.kitty-guino-img {
+  height: 54px;
+  width: auto;
+  display: block;
+}
+
+.marca-sub {
+  color: #f5b700;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.4px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 7px 12px;
+  border: 1px solid #333333;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.menu a:hover,
+.menu a.activo {
+  background-color: #ff1e8a;
+  border-color: #ff1e8a;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Barra de estado de sesion y rol */
+.barra-estado {
+  background-color: #1a1a1a;
+  color: #f4f4f6;
+  padding: 8px 24px;
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  border-bottom: 2px solid #f5b700;
+}
+
+.barra-estado strong {
+  color: #f5b700;
+}
+
+.contenedor {
+  max-width: 1050px;
+  margin: 24px auto;
+  padding: 0 18px;
+}
+
+/* Banner principal */
+.banner {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 32px 24px;
+  border-radius: 6px;
+  border-left: 6px solid #ff1e8a;
+  border-bottom: 4px solid #f5b700;
+  margin-bottom: 24px;
+}
+
+.banner h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.banner h1 span {
+  color: #ff1e8a;
+}
+
+.banner p {
+  color: #f4f4f6;
+  margin-bottom: 14px;
+}
+
+.acciones-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.boton {
+  display: inline-block;
+  background-color: #ff1e8a;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 9px 15px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.boton:hover {
+  background-color: #e60073;
+}
+
+.boton:active {
+  transform: translateY(1px);
+}
+
+.boton:disabled {
+  background-color: #777777;
+  cursor: not-allowed;
+}
+
+.boton-secundario {
+  display: inline-block;
+  background-color: #1a1a1a;
+  color: #f5b700;
+  text-decoration: none;
+  padding: 8px 14px;
+  border: 1px solid #f5b700;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.boton-secundario:hover {
+  background-color: #f5b700;
+  color: #111111;
+}
+
+.badge-paypal {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #111111;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 7px 12px;
+  border-radius: 4px;
+  border: 2px solid #f5b700;
+}
+
+/* Slider interactivo de avisos */
+.slider-kittys {
+  position: relative;
+  background-color: #111111;
+  color: #ffffff;
+  border-radius: 6px;
+  border: 1px solid #333333;
+  border-top: 4px solid #f5b700;
+  padding: 20px 24px;
+  margin-bottom: 24px;
+}
+
+.slider-diapositiva {
+  display: none;
+}
+
+.slider-diapositiva.activa {
+  display: block;
+}
+
+.slider-diapositiva h3 {
+  color: #f5b700;
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.slider-diapositiva p {
+  color: #f4f4f6;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.slider-controles {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+
+.slider-puntos {
+  display: flex;
+  gap: 8px;
+}
+
+.slider-punto {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  background-color: #555555;
+  cursor: pointer;
+}
+
+.slider-punto.activo {
+  background-color: #ff1e8a;
+}
+
+.titulo-seccion {
+  margin-bottom: 16px;
+}
+
+.titulo-seccion h1,
+.titulo-seccion h2 {
+  font-size: 24px;
+  color: #111111;
+  margin-bottom: 4px;
+  border-left: 4px solid #ff1e8a;
+  padding-left: 10px;
+}
+
+.titulo-seccion p {
+  color: #444444;
+  font-size: 14px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.tarjeta {
+  background-color: #ffffff;
+  border: 1px solid #d4d4d8;
+  border-top: 3px solid #ff1e8a;
+  border-radius: 6px;
+  padding: 18px;
+}
+
+.tarjeta h3 {
+  margin-bottom: 8px;
+  font-size: 18px;
+  color: #111111;
+}
+
+.tarjeta p {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #222222;
+}
+
+.etiqueta {
+  display: inline-block;
+  background-color: #111111;
+  color: #f5b700;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 3px;
+  margin-bottom: 8px;
+}
+
+.filtros {
+  background-color: #ffffff;
+  border: 1px solid #d4d4d8;
+  border-left: 4px solid #f5b700;
+  padding: 14px;
+  border-radius: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+  margin-bottom: 20px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.filtros .campo {
+  margin-bottom: 0;
+  flex: 1;
+  min-width: 150px;
+}
+
+label {
+  font-size: 13px;
+  font-weight: bold;
+  color: #111111;
+}
+
+input,
+select,
+textarea {
+  padding: 8px 10px;
+  border: 1px solid #888888;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #111111;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #ff1e8a;
+  border-color: #ff1e8a;
+}
+
+.error-campo {
+  color: #e60073;
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 3px;
+  min-height: 16px;
+}
+
+.tabla-responsive {
+  width: 100%;
+  overflow-x: auto;
+  margin-bottom: 24px;
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border: 1px solid #d4d4d8;
+  margin-bottom: 24px;
+}
+
+.tabla-responsive .tabla {
+  margin-bottom: 0;
+}
+
+.tabla th,
+.tabla td {
+  border: 1px solid #d4d4d8;
+  padding: 10px 12px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.tabla th {
+  background-color: #111111;
+  color: #ffffff;
+  border-bottom: 2px solid #ff1e8a;
+}
+
+.tabla tr:nth-child(even) {
+  background-color: #f4f4f6;
+}
+
+.caja-aviso {
+  background-color: #ffffff;
+  border: 2px solid #ff1e8a;
+  border-radius: 6px;
+  padding: 16px;
+  margin-top: 16px;
+  margin-bottom: 20px;
+}
+
+.caja-aviso h3 {
+  color: #e60073;
+  margin-bottom: 6px;
+}
+
+.caja-api-paypal {
+  background-color: #111111;
+  color: #f4f4f6;
+  border: 2px solid #f5b700;
+  border-radius: 6px;
+  padding: 14px;
+  margin-top: 12px;
+  font-family: Consolas, monospace;
+  font-size: 12px;
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
+
+.oculto {
+  display: none;
+}
+
+.pie {
+  background-color: #111111;
+  color: #ffffff;
+  text-align: center;
+  padding: 18px;
+  margin-top: 32px;
+  font-size: 13px;
+  border-top: 4px solid #ff1e8a;
+}
+
+.pie a {
+  color: #f5b700;
+  text-decoration: underline;
+}
+
+/* ---------------- EQUIPO OFICIAL (CANCHA VERTICAL VNL) ---------------- */
+.cancha-vnl-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.cancha-vnl-borde {
+  width: 100%;
+  max-width: 560px;
+  background-color: #000000;
+  padding: 16px;
+  border-radius: 10px;
+  border: 3px solid #111111;
+  box-shadow: 0 6px 18px rgba(17, 17, 17, 0.14);
+}
+
+.cancha-vnl-superficie {
+  position: relative;
+  background-color: #3a001c;
+  border: 3px solid #ffffff;
+  border-radius: 4px;
+  padding: 18px 14px 22px;
+  color: #ffffff;
+}
+
+.cancha-red-vnl {
+  background-color: #111111;
+  border: 2px solid #ffffff;
+  border-left: 6px solid #f5b700;
+  border-right: 6px solid #f5b700;
+  color: #ffffff;
+  text-align: center;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  padding: 6px 10px;
+  margin-bottom: 14px;
+  border-radius: 3px;
+}
+
+.linea-ataque-vnl {
+  border-bottom: 2px dashed rgba(255, 255, 255, 0.85);
+  margin: 12px 0 18px;
+  position: relative;
+  text-align: right;
+}
+
+.fila-cancha-vnl {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  align-items: start;
+}
+
+.jugador-cancha {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 6px 4px;
+  border-radius: 8px;
+  background-color: rgba(17, 17, 17, 0.28);
+}
+
+.jugador-foto-marco {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 3px solid #f5b700;
+  outline: 2px solid #ff1e8a;
+  overflow: hidden;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 6px;
+}
+
+.jugador-foto-marco img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.jugador-nombre {
+  font-size: 13px;
+  font-weight: bold;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.jugador-dorsal {
+  display: inline-block;
+  margin-top: 3px;
+  background-color: #f5b700;
+  color: #111111;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 1px 8px;
+  border-radius: 10px;
+}
+
+.jugador-rol {
+  font-size: 11px;
+  color: #ffe3f1;
+  margin-top: 2px;
+}
+
+.banner-equipo-mini {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 16px 20px;
+  border-radius: 6px;
+  border-left: 5px solid #ff1e8a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.banner-equipo-mini h2 {
+  font-size: 20px;
+  margin-bottom: 2px;
+  color: #ffffff;
+}
+
+.banner-equipo-mini p {
+  font-size: 13px;
+  color: #f5b700;
+  margin: 0;
+}
+
+/* Diseño responsivo para tablet y celular */
+@media (max-width: 820px) {
+  .grid-3,
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .encabezado {
+    padding: 12px 16px;
+  }
+
+  .banner h1 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .jugador-foto-marco {
+    width: 56px;
+    height: 56px;
+  }
+
+  .jugador-nombre {
+    font-size: 11px;
+  }
+
+  .menu a {
+    padding: 6px 9px;
+    font-size: 13px;
+  }
+}

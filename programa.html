@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programa - Proyecto Kittys</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <a href="index.html" class="marca-kittys" title="Academia de Voleibol Kittys">
+      <img src="img/kitty-guino.png" alt="Kitty con guino apoyada en Kittys" class="kitty-guino-img">
+      <span class="marca-sub">ACADEMIA KITTYS</span>
+    </a>
+    <ul class="menu">
+    <li><a href="index.html">Menu Principal</a></li>
+    <li><a href="programa.html" class="activo">Programa</a></li>
+    <li><a href="ponencias.html">Ponencias</a></li>
+    <li><a href="memoria.html">Memoria</a></li>
+    <li><a href="registro.html">Registro</a></li>
+    <li><a href="equipo.html">Equipo Oficial</a></li>
+    <li><a href="pagos.html">Pagos</a></li>
+    <li><a href="admin.html">Administrador</a></li>
+    </ul>
+  </header>
+  <div class="barra-estado">
+    <div>
+      Sesion activa: <strong id="estado-usuario">Invitado Kittys</strong> (Tipo sesion: <strong id="estado-rol-sesion">usuario</strong>)
+    </div>
+    <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+      <select id="select-rol-sesion-local" aria-label="Cambiar tipo de sesion" style="padding:3px 6px; font-size:12px;">
+        <option value="usuario">Sesion Usuario</option>
+        <option value="admin">Sesion Admin</option>
+      </select>
+      <button type="button" id="btn-cambiar-sesion-local" class="boton-secundario" style="padding:3px 8px; font-size:12px;">Cambiar</button>
+    </div>
+  </div>
+
+  <main class="contenedor">
+    <section class="titulo-seccion">
+      <h1>Programa de Actividades</h1>
+      <p>Sede: YMCA, Torreon, Coahuila | Ciclo: 15 de enero al 18 de agosto del 2027.</p>
+    </section>
+
+    <form id="form-filtro-programa" class="filtros">
+      <div class="campo">
+        <label for="filtro-dia">Dia</label>
+        <select id="filtro-dia">
+          <option value="todos">Todos</option>
+          <option value="Jueves">Jueves</option>
+          <option value="Viernes">Viernes</option>
+          <option value="Sabado">Sabado</option>
+        </select>
+      </div>
+      <div class="campo">
+        <label for="filtro-tipo">Tipo</label>
+        <select id="filtro-tipo">
+          <option value="todos">Todos</option>
+          <option value="Clinica">Clinica</option>
+          <option value="Entrenamiento">Entrenamiento</option>
+          <option value="Fogueo">Fogueo</option>
+        </select>
+      </div>
+      <div class="campo">
+        <label for="filtro-sala">Cancha / Sala</label>
+        <select id="filtro-sala">
+          <option value="todos">Todas</option>
+          <option value="Cancha Central">Cancha Central</option>
+          <option value="Cancha 2">Cancha 2</option>
+          <option value="Sala Tactica">Sala Tactica</option>
+        </select>
+      </div>
+      <button type="submit" class="boton">Filtrar</button>
+    </form>
+
+    <div class="tabla-responsive">
+      <table class="tabla">
+        <thead>
+          <tr>
+            <th>Dia</th>
+            <th>Hora</th>
+            <th>Actividad</th>
+            <th>Tipo</th>
+            <th>Cancha / Sala</th>
+            <th>Ponente</th>
+          </tr>
+        </thead>
+        <tbody id="tbody-programa"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <p>Proyecto Kittys - Academia de Voleibol (YMCA, Torreon, Coahuila | 15 de enero al 18 de agosto del 2027) | <a href="xml/kittys.xml">Ver estructura XML</a> | <a href="admin.html">Panel Administrador</a></p>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
